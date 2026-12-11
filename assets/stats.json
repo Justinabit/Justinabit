@@ -5,11 +5,11 @@
   "timezone": "Asia/Manila",
   "totalRepos": 26,
   "stars": 4,
-  "pullRequests": 14,
-  "contributions": 158,
-  "totalCommits": 118,
+  "pullRequests": 18,
+  "contributions": 183,
+  "totalCommits": 139,
   "streak": {
-    "current": 1,
+    "current": 2,
     "longest": 5
   },
   "languages": {
@@ -18,46 +18,46 @@
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "size": 1890395,
-        "pct": 48.193515935846165
+        "size": 2250231,
+        "pct": 52.38897122813684
       },
       {
         "name": "Java",
         "color": "#b07219",
         "size": 694117,
-        "pct": 17.695740149990733
+        "pct": 16.160152243018896
       },
       {
         "name": "TypeScript",
         "color": "#3178c6",
         "size": 572207,
-        "pct": 14.587780423193418
+        "pct": 13.321892756582987
       },
       {
         "name": "CSS",
         "color": "#663399",
-        "size": 394237,
-        "pct": 10.050633408361842
+        "size": 403954,
+        "pct": 9.404694221833575
       },
       {
         "name": "HTML",
         "color": "#e34c26",
-        "size": 252387,
-        "pct": 6.43432558089733
+        "size": 255563,
+        "pct": 5.949914766073499
       },
       {
         "name": "PLpgSQL",
         "color": "#336790",
         "size": 68358,
-        "pct": 1.7427111065901952
+        "pct": 1.5914834055761287
       },
       {
         "name": "Python",
         "color": "#3572A5",
         "size": 50808,
-        "pct": 1.2952933951203172
+        "pct": 1.1828913787780793
       }
     ]
   },
-  "updated": "2026-12-10T06:17:08.791Z"
+  "updated": "2026-12-11T08:06:08.418Z"
 }
